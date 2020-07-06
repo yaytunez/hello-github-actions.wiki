@@ -1,3 +1,3 @@
-* Sidebar one
-* Sidebar two
-* Sidebar three
+Item one
+Item two
+Item three
